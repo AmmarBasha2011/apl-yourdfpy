@@ -1,0 +1,20 @@
+{
+  "name": "yourdfpy",
+  "package": "yourdfpy",
+  "version": "1.0.0",
+  "title": "مكتبة yourdfpy — مكتبة yourdfpy للغة APL للغة APL",
+  "description": "مكتبة yourdfpy للغة APL. كلمات عربية للغة APL تلف حزمة yourdfpy.",
+  "entry": "yourdfpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yourdfpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yourdfpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yourdfpy"
+}
