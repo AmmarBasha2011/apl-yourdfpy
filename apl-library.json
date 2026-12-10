@@ -3,7 +3,7 @@
  "package": "yourdfpy",
  "version": "1.0.0",
  "title": "مكتبة yourdfpy للغة APL",
- "description": "مكتبة yourdfpy للغة APL. كلمات عربية للغة APL تلف حزمة yourdfpy.",
+ "description": "تحميل ملفات URDF وعرضها بأسماء عربية: المفاصل والرسم.",
  "entry": "yourdfpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
